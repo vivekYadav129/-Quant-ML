@@ -1,0 +1,16 @@
+pandas>=2.2.0
+numpy>=1.26.0
+yfinance>=0.2.54
+matplotlib>=3.9.0
+plotly>=5.22.0
+scikit-learn>=1.5.0
+statsmodels>=0.14.2
+# 1.51.0 is the floor because dashboard/app.py uses the modern `width` argument,
+# which replaced the deprecated `use_container_width`. That argument is gone in
+# current Streamlit releases, so 1.38 no longer works for the dashboard.
+streamlit>=1.51.0
+pytest>=8.3.2
+jupyter>=1.1.1
+ipykernel>=6.29.5
+black>=24.8.0
+flake8>=7.1.1
